@@ -24461,3 +24461,6 @@ change_id,action_id,change_date,action,list_name,entity_type,name,country,progra
 24460,702,2026-12-09,added,SDN,entity,SIDERCO S.A. DE C.V.,Mexico,SDGT|ILLICIT-DRUGS-EO14059,Counter Terrorism,,"MEDRANO PALOMERA, Roberto"
 24461,702,2026-12-09,added,SDN,entity,VACACIONES VG,Mexico,SDGT|ILLICIT-DRUGS-EO14059,Counter Terrorism,,"BERRELLEZ PELAYO, Edgar Ruben"
 24462,702,2026-12-09,updated,SDN,individual,"FLORES MENDOZA, Severo",Mexico,SDGT|ILLICIT-DRUGS-EO14059,Counter Terrorism,Rey Mago,CARTEL DE JALISCO NUEVA GENERACION
+24463,703,2026-12-10,added,SDN,individual,"AL-AWLAKI, Sa'ad bin Atef",Yemen,SDGT,Counter Terrorism,"AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif",AL-QA'IDA IN THE ARABIAN PENINSULA
+24464,703,2026-12-10,added,SDN,individual,"AL-QOSI, Ibrahim Ahmed Mahmoud",Sudan,SDGT,Counter Terrorism,"AL-SUDANI, Abu Khubaib|AL-SUDANI, Khubayb",AL-QA'IDA IN THE ARABIAN PENINSULA
+24465,703,2026-12-10,updated,SDN,individual,"NABAGALA, Hamidah",Uganda,SDGT,Counter Terrorism,"NABAGGALA, Hamida|NABAGGALA, Hamidah",ISLAMIC STATE OF IRAQ AND THE LEVANT

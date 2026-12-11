@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-12-10T00:00:05.474Z">
+<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-12-11T00:00:05.405Z">
   <INDIVIDUALS>
     <INDIVIDUAL>
       <DATAID>6907993</DATAID>
@@ -9866,6 +9866,7 @@ Committee for Space Technology</VALUE>
       <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
       <REFERENCE_NUMBER>KPi.007</REFERENCE_NUMBER>
       <LISTED_ON>2013-01-22</LISTED_ON>
+      <GENDER>Male</GENDER>
       <COMMENTS1>General Manager of the Sohae Satellite Launching Station and head of
 launch center at which the 13 April and 12 December 2012 launches took place.</COMMENTS1>
       <HAS_INTERPOL_LINK>NO</HAS_INTERPOL_LINK>
@@ -11520,6 +11521,7 @@ key personnel appointments for the Workers’ Party of Korea and the DPRK’s mi
       <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
       <REFERENCE_NUMBER>KPi.042</REFERENCE_NUMBER>
       <LISTED_ON>2017-06-02</LISTED_ON>
+      <GENDER>Male</GENDER>
       <COMMENTS1>Gender: male.</COMMENTS1>
       <HAS_INTERPOL_LINK>NO</HAS_INTERPOL_LINK>
       <INTERPOL_LINK/>
@@ -12505,6 +12507,7 @@ including acquisition and procurement</VALUE>
       <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
       <REFERENCE_NUMBER>KPi.064</REFERENCE_NUMBER>
       <LISTED_ON>2017-12-22</LISTED_ON>
+      <GENDER>Male</GENDER>
       <COMMENTS1>In 2016, Ch’oe So’k-min was the deputy representative at the Foreign Trade Bank branch office in that overseas location. He has been associated with cash transfers from that overseas Foreign Trade Bank office to banks affiliated with North Korean special organizations and Reconnaissance General Bureau operatives located overseas in an effort to evade sanctions. Gender: male.</COMMENTS1>
       <HAS_INTERPOL_LINK>NO</HAS_INTERPOL_LINK>
       <INTERPOL_LINK/>
@@ -16497,7 +16500,7 @@ Feb. 2001</NOTE>
       <REFERENCE_NUMBER>QDi.062</REFERENCE_NUMBER>
       <LISTED_ON>2002-04-24</LISTED_ON>
       <NAME_ORIGINAL_SCRIPT>محمد لكحل</NAME_ORIGINAL_SCRIPT>
-      <COMMENTS1>Professor of Chemistry. Deported from Italy to Tunisia on 27 Aug. 2006. Legally changed family name from Aouani to Lakhal in 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>Professor of Chemistry. Deported from Italy to Tunisia on 27 Aug. 2006. Legally changed family name from Aouani to Lakhal in 2014. Arrested in Tunis, Tunisia in May 2021. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2001-45569</INTERPOL_LINK>
       <NATIONALITY>
@@ -16515,6 +16518,7 @@ Feb. 2001</NOTE>
         <VALUE>2019-12-06</VALUE>
         <VALUE>2020-05-07</VALUE>
         <VALUE>2023-10-30</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2010-04-22</VALUE>
@@ -16557,7 +16561,7 @@ Feb. 2001</NOTE>
         <NOTE>formerly listed as</NOTE>
       </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
-        <COUNTRY/>
+        <COUNTRY>Tunisia</COUNTRY>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
@@ -19042,7 +19046,7 @@ province, Algeria</NOTE>
       <REFERENCE_NUMBER>QDi.142</REFERENCE_NUMBER>
       <LISTED_ON>2003-11-12</LISTED_ON>
       <NAME_ORIGINAL_SCRIPT>راضي عبد السميع أبواليزيد العياشي</NAME_ORIGINAL_SCRIPT>
-      <COMMENTS1>Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. In custody in Italy. Due for release on 6 Jan. 2012. Subject to expulsion from Italy after serving the sentence INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. He was in custody in Italy and due for release on 6 Jan. 2012. On 27 July 2012, he was deported from Italy and as of August 2026 he was in Egypt. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2003-16937</INTERPOL_LINK>
       <NATIONALITY>
@@ -19058,6 +19062,7 @@ province, Algeria</NOTE>
         <VALUE>2017-03-29</VALUE>
         <VALUE>2019-05-01</VALUE>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2010-06-21</VALUE>
@@ -19070,10 +19075,7 @@ province, Algeria</NOTE>
         <ALIAS_NAME>Mera’i</ALIAS_NAME>
       </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
-        <STREET>Via Cilea 40</STREET>
-        <CITY>Milan</CITY>
-        <COUNTRY>Italy</COUNTRY>
-        <NOTE>Domicile</NOTE>
+        <COUNTRY>Egypt</COUNTRY>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
@@ -19189,6 +19191,7 @@ province, Algeria</NOTE>
         <VALUE>2019-03-29</VALUE>
         <VALUE>2019-05-01</VALUE>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2010-06-08</VALUE>
@@ -19201,12 +19204,16 @@ province, Algeria</NOTE>
         <ALIAS_NAME>Abdelhamid Al Kurdi</ALIAS_NAME>
       </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
-        <CITY>Sulaymaniya</CITY>
+        <STATE_PROVINCE>Sulaymaniya Governorate</STATE_PROVINCE>
         <COUNTRY>Iraq</COUNTRY>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
         <DATE>1975-11-01</DATE>
+      </INDIVIDUAL_DATE_OF_BIRTH>
+      <INDIVIDUAL_DATE_OF_BIRTH>
+        <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
+        <DATE>1974-11-01</DATE>
       </INDIVIDUAL_DATE_OF_BIRTH>
       <INDIVIDUAL_PLACE_OF_BIRTH>
         <CITY>Poshok</CITY>
@@ -20377,6 +20384,7 @@ province, Algeria</NOTE>
         <VALUE>2019-12-06</VALUE>
         <VALUE>2023-10-30</VALUE>
         <VALUE>2026-11-20</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2010-07-29</VALUE>
@@ -20453,7 +20461,7 @@ province, Algeria</NOTE>
         <DATE>1960-06-16</DATE>
       </INDIVIDUAL_DATE_OF_BIRTH>
       <INDIVIDUAL_PLACE_OF_BIRTH>
-        <CITY>Qaylubiyah</CITY>
+        <STATE_PROVINCE>Qaylubiyah Governorate</STATE_PROVINCE>
         <COUNTRY>Egypt</COUNTRY>
       </INDIVIDUAL_PLACE_OF_BIRTH>
       <INDIVIDUAL_DOCUMENT/>
@@ -20484,9 +20492,9 @@ province, Algeria</NOTE>
         <VALUE>2010-01-25</VALUE>
         <VALUE>2011-12-13</VALUE>
         <VALUE>2012-11-15</VALUE>
-        <VALUE>2015-12-10</VALUE>
         <VALUE>2019-05-01</VALUE>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2009-10-05</VALUE>
@@ -20503,12 +20511,10 @@ province, Algeria</NOTE>
         <ALIAS_NAME>Kawa Hamawandi</ALIAS_NAME>
         <NOTE>previously listed as</NOTE>
       </INDIVIDUAL_ALIAS>
-      <INDIVIDUAL_ALIAS>
-        <QUALITY>Good</QUALITY>
-        <ALIAS_NAME>Kawa Omar Ahmed</ALIAS_NAME>
-      </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
-        <STREET>Arbil – Qushtuba – house no. SH 11, alley 5380</STREET>
+        <STREET>House no. SH 11, Alley 5380</STREET>
+        <CITY>Qushtupa</CITY>
+        <STATE_PROVINCE>Erbil Governorate</STATE_PROVINCE>
         <COUNTRY>Iraq</COUNTRY>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
@@ -23103,6 +23109,7 @@ expired on 15 Sep. 2009.</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.268</REFERENCE_NUMBER>
       <LISTED_ON>2009-04-15</LISTED_ON>
+      <GENDER>Male</GENDER>
       <COMMENTS1>Overall leader and commander of the Eastern Turkistan Islamic Movement (QDe.088). Involved in fundraising and recruitment for this organization. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2009-12213</INTERPOL_LINK>
@@ -23424,6 +23431,9 @@ expired on 15 Sep. 2009.</NOTE>
       <COMMENTS1>Other possible date of birth: 1979. He is a cousin of Ghazy Fezza Hishan Al Mazidih (QDi.277). Financial facilitator of the Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (AQI) (QDe.115) as of 2015 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2008-15901</INTERPOL_LINK>
+      <NATIONALITY>
+        <VALUE>Syrian Arab Republic</VALUE>
+      </NATIONALITY>
       <LIST_TYPE>
         <VALUE>UN List</VALUE>
       </LIST_TYPE>
@@ -23432,6 +23442,7 @@ expired on 15 Sep. 2009.</NOTE>
         <VALUE>2016-01-15</VALUE>
         <VALUE>2019-05-01</VALUE>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2019-02-21</VALUE>
@@ -23486,6 +23497,9 @@ expired on 15 Sep. 2009.</NOTE>
       <COMMENTS1>He is a cousin of Akram Turki Hishan Al Mazidih (QDi.276). Terrorist attack organizer for the Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (AQI) (QDe.115) as of 2015 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2008-15900</INTERPOL_LINK>
+      <NATIONALITY>
+        <VALUE>Syrian Arab Republic</VALUE>
+      </NATIONALITY>
       <LIST_TYPE>
         <VALUE>UN List</VALUE>
       </LIST_TYPE>
@@ -23493,6 +23507,7 @@ expired on 15 Sep. 2009.</NOTE>
         <VALUE>2015-12-10</VALUE>
         <VALUE>2019-05-01</VALUE>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2019-02-21</VALUE>
@@ -25741,7 +25756,7 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
       <REFERENCE_NUMBER>QDi.318</REFERENCE_NUMBER>
       <LISTED_ON>2013-10-21</LISTED_ON>
       <NAME_ORIGINAL_SCRIPT>محمد جمال عبدالرحيم أحمد الكاشف</NAME_ORIGINAL_SCRIPT>
-      <COMMENTS1>rained in Afghanistan in the late 1980s with Al-Qaida (QDe.004) to make bombs. Former top military commander of the Egyptian Islamic Jihad (QDe.003). Since 2011, established Muhammad Jamal Network (MJN) (QDe.136) and terrorist training camps in Egypt and Libya. Conducted MJN’s terrorist activities with support from Al-Qaida in the Arabian Peninsula (AQAP) (QDe.129). Reported to be involved in the attack on the United States Mission in Benghazi, Libya, on 11 Sep. 2012. Headed Nasr City terrorist cell in Egypt in 2012. Linked to Aiman al-Zawahiri (QDi.006) and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov. 2012. Imprisoned in Egypt pending trial as of Sep. 2013. Wife’s name is Samah ‘Ali Al-Dahabani (Yemeni national) INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>Trained in Afghanistan in the late 1980s with Al-Qaida (QDe.004) to make bombs. Former top military commander of the Egyptian Islamic Jihad (QDe.003). Since 2011, established Muhammad Jamal Network (MJN) (QDe.136) and terrorist training camps in Egypt and Libya. Conducted MJN’s terrorist activities with support from Al-Qaida in the Arabian Peninsula (AQAP) (QDe.129). Reported to be involved in the attack on the United States Mission in Benghazi, Libya, on 11 Sep. 2012. Headed Nasr City terrorist cell in Egypt in 2012. Linked to Aiman al-Zawahiri (QDi.006) and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov. 2012. He was convicted and sentenced to life imprisonment and as of August 2026 he was serving his prison sentence in Egypt. Wife’s name is Samah ‘Ali Al-Dahabani (Yemeni national) INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2013-58895</INTERPOL_LINK>
       <NATIONALITY>
@@ -25753,6 +25768,7 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
       <LAST_DAY_UPDATED>
         <VALUE>2019-05-01</VALUE>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2019-02-21</VALUE>
@@ -26582,7 +26598,8 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.330</REFERENCE_NUMBER>
       <LISTED_ON>2014-09-23</LISTED_ON>
-      <COMMENTS1>Has ties to numerous senior Al-Qaida (QDe.004) leaders. Wanted by the Saudi Arabian Government for terrorism. Father's name is Abdullah Razeeq al Mouled al Sbhua. Physical description: eye colour: dark; hair colour: dark; complexion: dark. Speaks Arabic. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <GENDER>Male</GENDER>
+      <COMMENTS1>Reportedly deceased as of August 2026. Has ties to numerous senior Al-Qaida (QDe.004) leaders. Wanted by the Saudi Arabian Government for terrorism. Father's name is Abdullah Razeeq al Mouled al Sbhua. Physical description: eye colour: dark; hair colour: dark; complexion: dark. Speaks Arabic. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2014-58266</INTERPOL_LINK>
       <NATIONALITY>
@@ -26595,6 +26612,7 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
         <VALUE>2019-12-06</VALUE>
         <VALUE>2020-09-10</VALUE>
         <VALUE>2023-10-30</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2019-12-04</VALUE>
@@ -27133,13 +27151,14 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
       <DATAID>6908419</DATAID>
       <VERSIONNUM>1</VERSIONNUM>
       <FIRST_NAME>‘ABD AL-RAHMAN</FIRST_NAME>
-      <SECOND_NAME>MUHAMMAD</SECOND_NAME>
-      <THIRD_NAME>MUSTAFA</THIRD_NAME>
-      <FOURTH_NAME>AL-QADULI</FOURTH_NAME>
+      <SECOND_NAME>MOHAMMAD</SECOND_NAME>
+      <THIRD_NAME>MUSTAFA ABD AL-QADER</THIRD_NAME>
+      <FOURTH_NAME>QADDU AL SHAYKHLAR</FOURTH_NAME>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.339</REFERENCE_NUMBER>
       <LISTED_ON>2014-09-23</LISTED_ON>
-      <COMMENTS1>Senior Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (AQI) (QDe.115), official. Reportedly killed in Syria in 2016. Previously served as a representative of AQI to Al-Qaida (QDe.004) senior leadership in Pakistan INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <NAME_ORIGINAL_SCRIPT>عبد الرحمن محمد مصطفى عبد القادر قدو أل شیخلار</NAME_ORIGINAL_SCRIPT>
+      <COMMENTS1>He was a senior member of Al-Qaida (QDe.004), serving as the representative of AQI to Al-Qaida’s (QDe.004) senior leadership in Pakistan. He later joined and pledged allegiance to Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (AQI) (QDe.115), as a senior official. Reportedly killed in Syria on 24 March 2016. His mother is Fatema Ya’qub Ibrahim. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2014-58617</INTERPOL_LINK>
       <NATIONALITY>
@@ -27152,6 +27171,7 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
         <VALUE>2019-12-06</VALUE>
         <VALUE>2023-10-30</VALUE>
         <VALUE>2023-12-14</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2019-12-04</VALUE>
@@ -27206,12 +27226,79 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
         <QUALITY>Low</QUALITY>
         <ALIAS_NAME>Abu Zayna</ALIAS_NAME>
       </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>‘Abd al-Rahman Muhammad Mustafa Al-Qaduli</ALIAS_NAME>
+        <NOTE>formerly listed as</NOTE>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Ala’a</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Eman</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Hajji Eman</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Sayyid Dakhil</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Zaynab</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Hajji Taha</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abdallah Rashid al-Baghdadi</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Hasan Qardash</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Ala’a Al-Anbari</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Suhayb al-Iraqi</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Mus’ab al-Shami</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Ala al-Durr al-Islam</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Ubayda</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Alaa al-Afri</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Haji Imam</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
-        <COUNTRY/>
+        <STREET>Hay Al-Wahda Neighborhood</STREET>
+        <CITY>Tall 'Afar</CITY>
+        <STATE_PROVINCE>Ninawa</STATE_PROVINCE>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
-        <YEAR>1959</YEAR>
+        <DATE>1959-10-01</DATE>
       </INDIVIDUAL_DATE_OF_BIRTH>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
@@ -27235,6 +27322,7 @@ Abdul Rosyid Ridho Ba’asyir</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.340</REFERENCE_NUMBER>
       <LISTED_ON>2014-09-23</LISTED_ON>
+      <GENDER>Female</GENDER>
       <COMMENTS1>French terrorist fighter who travelled to Syria and joined Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (AQI) (QDe.115). Active in radicalizing and propagating Al-Qaida’s (QDe.004) ideology through the Internet. Incites violent activities against France. Currently detained in France. Gender: Female. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2014-58638</INTERPOL_LINK>
@@ -28990,7 +29078,7 @@ Federation for the Republic Karachayevo-Cherkessia</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.370</REFERENCE_NUMBER>
       <LISTED_ON>2015-09-29</LISTED_ON>
-      <COMMENTS1>Border emir of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115) as of Apr. 2015, and ISIL’s leader for operations outside of the Syrian Arab Republic and Iraq as of mid-2014. Facilitated the travel from Turkey to the Syrian Arab Republic of prospective ISIL fighters from Australia, Europe, and the Middle East. Managed ISIL’s guesthouse in Azaz, Syrian Arabic Republic as of 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>Reportedly deceased as of August 2026. Border emir of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115) as of Apr. 2015, and ISIL’s leader for operations outside of the Syrian Arab Republic and Iraq as of mid-2014. Facilitated the travel from Turkey to the Syrian Arab Republic of prospective ISIL fighters from Australia, Europe, and the Middle East. Managed ISIL’s guesthouse in Azaz, Syrian Arabic Republic as of 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2015-64561</INTERPOL_LINK>
       <NATIONALITY>
@@ -29003,6 +29091,7 @@ Federation for the Republic Karachayevo-Cherkessia</NOTE>
         <VALUE>2019-12-06</VALUE>
         <VALUE>2020-09-10</VALUE>
         <VALUE>2023-10-30</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2019-12-04</VALUE>
@@ -30506,7 +30595,7 @@ Federation for the Republic Karachayevo-Cherkessia</NOTE>
       <REFERENCE_NUMBER>QDi.403</REFERENCE_NUMBER>
       <LISTED_ON>2017-06-16</LISTED_ON>
       <GENDER>Male</GENDER>
-      <COMMENTS1>German foreign terrorist fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115). Physical description: eye colour: brown; hair colour: black; height: 178cm; weight: 80kg. European arrest warrant issued by the investigating judge of the German Federal Supreme Court on 13 Aug. 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>German foreign terrorist fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115). Detained in Syria before being transferred to Iraq in early 2026, where he remains in detention. Physical description: eye colour: brown; hair colour: black; height: 178cm; weight: 80kg. European arrest warrant issued by the investigating judge of the German Federal Supreme Court on 13 Aug. 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2017-170199</INTERPOL_LINK>
       <NATIONALITY>
@@ -30518,6 +30607,7 @@ Federation for the Republic Karachayevo-Cherkessia</NOTE>
       </LIST_TYPE>
       <LAST_DAY_UPDATED>
         <VALUE>2022-11-08</VALUE>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2022-11-08</VALUE>
@@ -30532,7 +30622,7 @@ Federation for the Republic Karachayevo-Cherkessia</NOTE>
         <ALIAS_NAME>Abu Lugmaan</ALIAS_NAME>
       </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
-        <COUNTRY/>
+        <COUNTRY>Iraq</COUNTRY>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
@@ -32726,7 +32816,7 @@ Feb. 2020</NOTE>
       <REFERENCE_NUMBER>QDi.432</REFERENCE_NUMBER>
       <LISTED_ON>2021-12-29</LISTED_ON>
       <NAME_ORIGINAL_SCRIPT>أشرف القيزاني</NAME_ORIGINAL_SCRIPT>
-      <COMMENTS1>Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video. Reportedly deceased in the summer of 2022. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2021-84506</INTERPOL_LINK>
       <NATIONALITY>
@@ -32736,7 +32826,7 @@ Feb. 2020</NOTE>
         <VALUE>UN List</VALUE>
       </LIST_TYPE>
       <LAST_DAY_UPDATED>
-        <VALUE/>
+        <VALUE>2026-12-10</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2026-11-02</VALUE>
@@ -32757,6 +32847,10 @@ Feb. 2020</NOTE>
         <QUALITY>Good</QUALITY>
         <ALIAS_NAME>Achraf Ben Fathi Ben Mabrouk Guizani</ALIAS_NAME>
       </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Abu Obeida El Kefi</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ADDRESS>
         <COUNTRY/>
       </INDIVIDUAL_ADDRESS>
@@ -32771,6 +32865,11 @@ Feb. 2020</NOTE>
       <INDIVIDUAL_DOCUMENT>
         <TYPE_OF_DOCUMENT>National Identification Number</TYPE_OF_DOCUMENT>
         <NUMBER>13601334</NUMBER>
+        <ISSUING_COUNTRY>Tunisia</ISSUING_COUNTRY>
+      </INDIVIDUAL_DOCUMENT>
+      <INDIVIDUAL_DOCUMENT>
+        <TYPE_OF_DOCUMENT>Passport</TYPE_OF_DOCUMENT>
+        <NUMBER>R942354</NUMBER>
         <ISSUING_COUNTRY>Tunisia</ISSUING_COUNTRY>
       </INDIVIDUAL_DOCUMENT>
       <SORT_KEY/>
@@ -32859,6 +32958,7 @@ Feb. 2020</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.436</REFERENCE_NUMBER>
       <LISTED_ON>2025-06-16</LISTED_ON>
+      <GENDER>Male</GENDER>
       <COMMENTS1>Abubakar Swalleh provides financial, material, or technological support for, or financial or other services to, or in support of, ISIL (listed as Al-Qaida in Iraq (QDe.115)). He acted, since 2018, as an ISIL facilitator who provides financial and logistic support including recruitment for ISIL in East and Southern Africa. Phone number: +963936016952. Gender: Male. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2025-47413</INTERPOL_LINK>
@@ -32931,6 +33031,7 @@ Feb. 2020</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.437</REFERENCE_NUMBER>
       <LISTED_ON>2026-03-26</LISTED_ON>
+      <GENDER>Male</GENDER>
       <NAME_ORIGINAL_SCRIPT>ﺳﺎﻣﻲ ﺟﺎﺳم ﻣﺣﻣد ﺟﻌﺎطﺔ اﻟﺟﺑوري</NAME_ORIGINAL_SCRIPT>
       <COMMENTS1>Assumed multiples roles within ISIL (Da’esh) listed as Al-Qaida in Iraq (QDe.115), including overseeing ISIL’s finances, material affairs and sources of revenue. He was also a member of the so-called Delegated Committee, which is the decision-making body of ISIL (Da’esh). He also participated in several terrorist operations against security forces while ISIL was controlling territory and was involved in the smuggling of oil derivates. Mother’s name: A’ishah Hasan. Gender: Male, Physical description: eye colour: black; hair colour: black; Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
@@ -33025,6 +33126,7 @@ Feb. 2020</NOTE>
       <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
       <REFERENCE_NUMBER>QDi.439</REFERENCE_NUMBER>
       <LISTED_ON>2026-03-30</LISTED_ON>
+      <GENDER>Female</GENDER>
       <NAME_ORIGINAL_SCRIPT>حميدة ناباجالا</NAME_ORIGINAL_SCRIPT>
       <COMMENTS1>Works as a mediator in financing channels for ISIL in Central Africa, has been charged with financing a bombing that occurred in the Ugandan capital, Kampala, in 2021, attempted to coerce her three children in Uganda to send them to ISIL camps in the Democratic Republic of the Congo. Gender: Female. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice.  INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>

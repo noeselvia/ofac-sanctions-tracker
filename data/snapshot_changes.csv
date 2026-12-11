@@ -1441,3 +1441,6 @@ snapshot_date,previous_snapshot,action,ent_num,name,sdn_type,programs,country,ch
 2026-12-10,2026-12-08,added,59212,"MARMOLEJO CARMONA, Edgar Eduardo",individual,SDGT|ILLICIT-DRUGS-EO14059,Mexico,
 2026-12-10,2026-12-08,added,59002,"SERVICIOS DLMAR, S.A. DE C.V.",entity,SDGT|ILLICIT-DRUGS-EO14059,Mexico,
 2026-12-10,2026-12-08,updated,35939,"FLORES MENDOZA, Severo",individual,SDGT|ILLICIT-DRUGS-EO14059,Mexico,program|remarks
+2026-12-11,2026-12-10,added,59360,"AL-AWLAKI, Sa'ad bin Atef",individual,SDGT,Yemen,
+2026-12-11,2026-12-10,added,59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",individual,SDGT,Yemen,
+2026-12-11,2026-12-10,updated,49967,"NABAGALA, Hamidah",individual,SDGT,"Congo, Democratic Republic of the",remarks

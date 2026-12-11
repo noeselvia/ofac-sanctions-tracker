@@ -12486,6 +12486,7 @@
 35937,53927,"1st Zapadny Proezd 12/1","Zelenograd 124460","Russia",-0- 
 35937,53928,"d. 6 str. 1, ul. Akademika Valieva","Zelenograd, Moscow 124460","Russia",-0- 
 35939,53932,-0- ,"Ameca, Jalisco","Mexico",-0- 
+35939,91295,-0- ,"Ahualulco de Mercado, Jalisco","Mexico",-0- 
 35956,53947,-0- ,-0- ,"Bosnia and Herzegovina",-0- 
 35957,53945,-0- ,-0- ,"Russia",-0- 
 35957,53946,"1 Square Tower Road","Cologny","Switzerland",-0- 
@@ -25059,6 +25060,8 @@
 58872,90742,"Tuek L'ak Muoy, Tuol Kuok","Phnom Penh","Cambodia",-0- 
 58873,90744,-0- ,-0- ,-0- ,-0- 
 58874,90745,-0- ,-0- ,-0- ,-0- 
+58877,90750,-0- ,"Bahia de Banderas, Nayarit","Mexico",-0- 
+58878,90752,-0- ,"Bahia de Banderas, Nayarit","Mexico",-0- 
 58879,90754,-0- ,-0- ,"Korea, North",-0- 
 58879,90755,-0- ,"Vladivostok","Russia",-0- 
 58880,90759,-0- ,-0- ,"Russia",-0- 
@@ -25123,7 +25126,15 @@
 58990,90895,-0- ,"Dubai","United Arab Emirates",-0- 
 58991,90897,"Unit 208, Second Floor, Plot EX20, Sepehr Building, Eghtesad Square, Iran Boulevard, Kish Industrial Phase 2","Kish, Hormozgan 7941658112","Iran",-0- 
 58992,90899,"North Unit, First Floor, No. 14, Shahid Davoud Jahanbaksh Nejad Street, Farmanieh","Tajrish, Tehran 1957944813","Iran",-0- 
+58994,90920,-0- ,"Puerto Vallarta, Jalisco","Mexico",-0- 
+58995,90922,-0- ,"Guadalajara, Jalisco","Mexico",-0- 
+58996,90924,-0- ,"Bahia de Banderas, Nayarit","Mexico",-0- 
 58997,90926,"Oficina 506, Edificio Santa Clara, Centro de Negocios Miramar, Calle 3 entre 76 y 78, Miramar, Playa","Havana","Cuba",-0- 
+58998,90928,-0- ,"Bahia de Banderas, Nayarit","Mexico",-0- 
+59000,90932,-0- ,"Puerto Vallarta, Jalisco","Mexico",-0- 
+59001,90934,-0- ,"Guadalajara, Jalisco","Mexico",-0- 
+59002,90936,-0- ,"Guadalajara, Jalisco","Mexico",-0- 
+59003,90938,-0- ,"Bahia de Banderas, Nayarit","Mexico",-0- 
 59031,90980,-0- ,-0- ,"Guatemala",-0- 
 59031,90999,-0- ,-0- ,"Honduras",-0- 
 59031,91000,-0- ,-0- ,"Belize",-0- 
@@ -25200,6 +25211,32 @@
 59187,91231,"Floor 2, No. 70, Shahid Khaled Islambouli Street, 30th Alley, Argentina-Saei","Tehran, Tehran","Iran",-0- 
 59188,91233,-0- ,"Zefta, Nabatieh","Lebanon",-0- 
 59189,91235,-0- ,"Zefta, Nabatieh","Lebanon",-0- 
+59190,91237,-0- ,"Guadalajara, Jalisco","Mexico",-0- 
+59191,91285,-0- ,"Zapopan, Jalisco","Mexico",-0- 
+59192,91240,-0- ,"Zapopan, Jalisco","Mexico",-0- 
+59192,91243,-0- ,"Tlajomulco de Zuniga, Jalisco","Mexico",-0- 
+59193,91242,-0- ,"Tonala, Jalisco","Mexico",-0- 
+59194,91245,-0- ,"Guadalajara, Jalisco","Mexico",-0- 
+59194,91246,-0- ,"San PedroTlaquepaque, Jalisco","Mexico",-0- 
+59195,91248,-0- ,"Guadalajara, Jalisco","Mexico",-0- 
+59196,91250,-0- ,"Bahia de Banderas, Nayarit","Mexico",-0- 
+59197,91252,-0- ,"Amatlan de Canas, Nayarit","Mexico",-0- 
+59198,91254,-0- ,"Ixtlan del Rio, Nayarit","Mexico",-0- 
+59199,91256,-0- ,"Ixtlan del Rio, Nayarit","Mexico",-0- 
+59200,91258,-0- ,"Tequila, Jalisco","Mexico",-0- 
+59201,91260,-0- ,-0- ,"Mexico",-0- 
+59202,91262,-0- ,"El Salvador, Jalisco","Mexico",-0- 
+59204,91266,-0- ,"Ahuacatlan, Nayarit","Mexico",-0- 
+59205,91268,-0- ,-0- ,"Mexico",-0- 
+59206,91270,-0- ,"La Yesca, Nayarit","Mexico",-0- 
+59207,91272,-0- ,-0- ,"Mexico",-0- 
+59208,91274,-0- ,-0- ,"Mexico",-0- 
+59209,91276,-0- ,"Ixtlan del Rio, Nayarit","Mexico",-0- 
+59210,91278,-0- ,"La Yesca, Nayarit","Mexico",-0- 
+59210,91294,-0- ,"Tepic, Nayarit","Mexico",-0- 
+59211,91280,-0- ,"Tecalitlan, Jalisco","Mexico",-0- 
+59212,91282,-0- ,"Ixtlan del Rio, Nayarit","Mexico",-0- 
+59213,91284,-0- ,"Xalisco, Nayarit","Mexico",-0- 
 59230,91287,"No. 54, Corner of 19th Alley, Nelson Mandela Boulevard (Africa Street)","Tehran, Tehran","Iran",-0- 
 59231,91289,-0- ,-0- ,"Iran",-0- 
 59232,91291,-0- ,-0- ,"Iran",-0- 
@@ -25246,4 +25283,6 @@
 59356,91471,"sos. Balcani, 2/2, ap. (of.) 43, Buiucani Chisinau","Chisinau MD-2071","Moldova",-0- 
 59357,91473,"d. 5 pom. N1 ofis 41, per. Shosseiny","Ryazan, Ryazan Region 390013","Russia",-0- 
 59359,91478,"Lakan Road","Rasht, Gilan","Iran",-0- 
+59360,91480,-0- ,"As Sa'id District, Shabwa Governorate","Yemen",-0- 
+59361,91482,-0- ,"Ma'rib, Ma'rib Governorate","Yemen",-0- 
 
