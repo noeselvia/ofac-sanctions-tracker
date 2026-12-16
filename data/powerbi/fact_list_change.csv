@@ -24472,3 +24472,88 @@ change_id,action_id,change_date,action,list_name,entity_type,name,country,progra
 24471,704,2026-12-15,added,SDN,entity,LEAP SOMNANG SECURITY CO.,Cambodia,CYBER4,Cyber,,
 24472,704,2026-12-15,added,SDN,entity,SECURITY RESPONSE CAMBODIA CO.,Cambodia,CYBER4,Cyber,,
 24473,704,2026-12-15,added,SDN,entity,ZD SECURITY CO.,Cambodia,CYBER4,Cyber,BIC SECURITY,
+24474,705,2026-12-16,added,SDN,individual,"BASSETT, Dwayne Andrew",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24475,705,2026-12-16,added,SDN,individual,"BOWE JR., Mario Alexander",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24476,705,2026-12-16,added,SDN,individual,"BOWE, Alecia Shawjuan",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,TOP NOTCH BUILDERS LIMITED
+24477,705,2026-12-16,added,SDN,individual,"DAVIDSON, Danny",Jamaica,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24478,705,2026-12-16,added,SDN,individual,"DAVIS, Riccardo Adolphus",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24479,705,2026-12-16,added,SDN,individual,"DELANCY, Domonick Cordell",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24480,705,2026-12-16,added,SDN,individual,"ELLIS, Sheikh Vashon",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24481,705,2026-12-16,added,SDN,individual,"FERGUSON, Darren Arthur",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,Hubba,
+24482,705,2026-12-16,added,SDN,individual,"HIELD, Samson Robert",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,TOP NOTCH BUILDERS LIMITED
+24483,705,2026-12-16,added,SDN,individual,"MEDINA MARMOLEJO, Ricardo",Colombia,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24484,705,2026-12-16,added,SDN,individual,"OLIVER, Elvis Elkana",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,War,
+24485,705,2026-12-16,added,SDN,individual,"SCAVELLA, Joshua McDonald",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,Cow,
+24486,705,2026-12-16,added,SDN,individual,"SEYMOUR, Raleigh",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24487,705,2026-12-16,added,SDN,individual,"SEYMOUR, Vandyke",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24488,705,2026-12-16,added,SDN,individual,"SMITH, Pedro Vincent",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24489,705,2026-12-16,added,SDN,individual,"SYMONETTE, Prince Albert",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24490,705,2026-12-16,added,SDN,individual,"WHYMS, Khadaff Travaldo",Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,
+24491,705,2026-12-16,added,SDN,entity,BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED,Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,BOWEPARTNERS & ASSOCIATES CORPORATE SERVICES LIMITED,"BOWE, Alecia Shawjuan"
+24492,705,2026-12-16,added,SDN,entity,BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW,Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,BOWEPARTNERS & ASSOCIATES|BOWEPARTNERS & ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL & ATTORNEYS-AT-LAW,"BOWE, Alecia Shawjuan"
+24493,705,2026-12-16,added,SDN,entity,COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD,Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,COMPLETE CONSTRUCTION INVESTMENT & DEVELOPMENT CO. LTD,TOP NOTCH BUILDERS LIMITED
+24494,705,2026-12-16,added,SDN,entity,K.W. PAVING LTD.,Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,,"WHYMS, Khadaff Travaldo"
+24495,705,2026-12-16,added,SDN,entity,PPP INVESTMENTS AND CONSTRUCTION CO. LTD,Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,PPP INVESTMENTS & CONSTRUCTION CO. LTD|TRIPLE P INVESTMENTS,TOP NOTCH BUILDERS LIMITED
+24496,705,2026-12-16,added,SDN,entity,TOP NOTCH BUILDERS LIMITED,Bahamas,ILLICIT-DRUGS-EO14059,Counter Narcotics,TOP NOTCH BUILDERS AND HEAVY EQUIPMENT,
+24497,705,2026-12-16,added,SDN,aircraft,C6-JET,Unknown,ILLICIT-DRUGS-EO14059,Counter Narcotics,,"WHYMS, Khadaff Travaldo"
+24498,705,2026-12-16,removed,SDN,individual,"KIM, Myong Chol",France,DPRK3,North Korea,"KIM, Myo'ng-Ch'o'l",SEK STUDIO
+24499,705,2026-12-16,removed,SDN,individual,"KIM, Myo'ng-Ch'o'l",France,DPRK3,North Korea,"KIM, Myong Chol",SEK STUDIO
+24500,705,2026-12-16,removed,SDN,entity,WAKED MONEY LAUNDERING ORGANIZATION,Panama,SDNTK,Counter Narcotics,,
+24501,705,2026-12-16,removed,SDN,individual,"WAKED HATUM, Nidal Ahmed",Spain,SDNTK,Counter Narcotics,"WAKED HATOUM, Nidal",WAKED MONEY LAUNDERING ORGANIZATION
+24502,705,2026-12-16,removed,SDN,individual,"WAKED HATOUM, Nidal",Spain,SDNTK,Counter Narcotics,"WAKED HATUM, Nidal Ahmed",WAKED MONEY LAUNDERING ORGANIZATION
+24503,705,2026-12-16,removed,SDN,individual,"WAKED FARES, Abdul Mohamed",Panama,SDNTK,Counter Narcotics,,WAKED MONEY LAUNDERING ORGANIZATION
+24504,705,2026-12-16,removed,SDN,individual,"WAKED HATUM, Gazy",Colombia,SDNTK,Counter Narcotics,"WAKED HATUM, Ghazi",WAKED MONEY LAUNDERING ORGANIZATION
+24505,705,2026-12-16,removed,SDN,individual,"WAKED HATUM, Ghazi",Colombia,SDNTK,Counter Narcotics,"WAKED HATUM, Gazy",WAKED MONEY LAUNDERING ORGANIZATION
+24506,705,2026-12-16,removed,SDN,individual,"WAKED HATUM, Jalal Ahmed",Panama,SDNTK,Counter Narcotics,"WAKED HATOUM, Jalal",WAKED MONEY LAUNDERING ORGANIZATION
+24507,705,2026-12-16,removed,SDN,individual,"WAKED HATOUM, Jalal",Panama,SDNTK,Counter Narcotics,"WAKED HATUM, Jalal Ahmed",WAKED MONEY LAUNDERING ORGANIZATION
+24508,705,2026-12-16,removed,SDN,individual,"WAKED HATUM, Ali",Unknown,SDNTK,Counter Narcotics,,WAKED MONEY LAUNDERING ORGANIZATION
+24509,705,2026-12-16,removed,SDN,entity,VIDA PANAMA  S.A.,Panama,SDNTK,Counter Narcotics,,
+24510,705,2026-12-16,removed,SDN,entity,GRUPO WISA,Panama,SDNTK,Counter Narcotics,LA RIVIERA,
+24511,705,2026-12-16,removed,SDN,entity,LA RIVIERA,Panama,SDNTK,Counter Narcotics,"GRUPO WISA, S.A.",
+24512,705,2026-12-16,removed,SDN,entity,GRUPO W S.A.,Panama,SDNTK,Counter Narcotics,HOMETEK,
+24513,705,2026-12-16,removed,SDN,entity,"""HOMETEK""",Panama,SDNTK,Counter Narcotics,GRUPO W S.A.,
+24514,705,2026-12-16,removed,SDN,individual,"WAKED DARWICH, Mohamed Abdo",Panama,SDNTK,Counter Narcotics,"WAKED DARWICH, Hamudi",WAKED MONEY LAUNDERING ORGANIZATION
+24515,705,2026-12-16,removed,SDN,individual,"WAKED DARWICH, Hamudi",Panama,SDNTK,Counter Narcotics,"WAKED DARWICH, Mohamed Abdo",WAKED MONEY LAUNDERING ORGANIZATION
+24516,705,2026-12-16,removed,SDN,entity,GRUPO CIMA PANAMA,Panama,SDNTK,Counter Narcotics,,
+24517,705,2026-12-16,removed,SDN,entity,INMOBILIARIA ROYPAL,Panama,SDNTK,Counter Narcotics,,
+24518,705,2026-12-16,removed,SDN,entity,FELIX B. MADURO S.A.,Panama,SDNTK,Counter Narcotics,,
+24519,705,2026-12-16,removed,SDN,entity,PANLI HOLDINGS,Panama,SDNTK,Counter Narcotics,,
+24520,705,2026-12-16,removed,SDN,entity,NARANJO ABAJO,Panama,SDNTK,Counter Narcotics,,
+24521,705,2026-12-16,removed,SDN,entity,SOHO DEVELOPERS,Panama,SDNTK,Counter Narcotics,,
+24522,705,2026-12-16,removed,SDN,entity,XZACT,Panama,SDNTK,Counter Narcotics,,
+24523,705,2026-12-16,removed,SDN,entity,ALBORADA S.A.,Panama,SDNTK,Counter Narcotics,,
+24524,705,2026-12-16,removed,SDN,entity,ALBORADA GARDENS,Panama,SDNTK,Counter Narcotics,,
+24525,705,2026-12-16,removed,SDN,entity,HOTELERA MUNDIAL,Panama,SDNTK,Counter Narcotics,,
+24526,705,2026-12-16,removed,SDN,entity,V.P. PROPERTIES,Panama,SDNTK,Counter Narcotics,,
+24527,705,2026-12-16,removed,SDN,entity,SEGOVIA IMPORT & EXPORT CORP.,Panama,SDNTK,Counter Narcotics,SEGOVIA IMPORT AND EXPORT CORP.,
+24528,705,2026-12-16,removed,SDN,entity,SEGOVIA IMPORT AND EXPORT CORP.,Panama,SDNTK,Counter Narcotics,SEGOVIA IMPORT & EXPORT CORP.,
+24529,705,2026-12-16,removed,SDN,entity,PANAMA-CHILE INTERNACIONAL,Panama,SDNTK,Counter Narcotics,,
+24530,705,2026-12-16,removed,SDN,entity,PLAZA MILENIO,Panama,SDNTK,Counter Narcotics,"MILLENNIUM PLAZA, S.A.",
+24531,705,2026-12-16,removed,SDN,entity,MILLENNIUM PLAZA,Panama,SDNTK,Counter Narcotics,"PLAZA MILENIO, S.A.",
+24532,705,2026-12-16,removed,SDN,entity,BIENES RAICES DEL CARIBE,Panama,SDNTK,Counter Narcotics,,
+24533,705,2026-12-16,removed,SDN,entity,CACIQUE 1 S.A.,Panama,SDNTK,Counter Narcotics,,
+24534,705,2026-12-16,removed,SDN,entity,LA GRAN VIA ZONA LIBRE,Panama,SDNTK,Counter Narcotics,,
+24535,705,2026-12-16,removed,SDN,entity,RESIDENCIAL CANAL VIEW,Panama,SDNTK,Counter Narcotics,,
+24536,705,2026-12-16,removed,SDN,entity,INMOBILIARIA J & M CORP,Panama,SDNTK,Counter Narcotics,INMOBILIARIA J AND M CORP,
+24537,705,2026-12-16,removed,SDN,entity,INMOBILIARIA J AND M CORP,Panama,SDNTK,Counter Narcotics,INMOBILIARIA J & M CORP,
+24538,705,2026-12-16,removed,SDN,entity,NUTRISHOP,Panama,SDNTK,Counter Narcotics,,
+24539,705,2026-12-16,removed,SDN,entity,SISTEMA CORESCO,Panama,SDNTK,Counter Narcotics,,
+24540,705,2026-12-16,removed,SDN,entity,INVERSIONES LDT,Panama,SDNTK,Counter Narcotics,,
+24541,705,2026-12-16,removed,SDN,entity,SERVICIO DE EQUIPO RODANTE INCORPORADO,Panama,SDNTK,Counter Narcotics,SER INC.,
+24542,705,2026-12-16,removed,SDN,entity,"""SER INC.""",Panama,SDNTK,Counter Narcotics,SERVICIO DE EQUIPO RODANTE INCORPORADO,
+24543,705,2026-12-16,removed,SDN,entity,MALALA 786,Panama,SDNTK,Counter Narcotics,,
+24544,705,2026-12-16,removed,SDN,entity,WAYSIDE CORPORATION,Panama,SDNTK,Counter Narcotics,,
+24545,705,2026-12-16,removed,SDN,entity,GLENDOR FINANCE S.A.,Panama,SDNTK,Counter Narcotics,,
+24546,705,2026-12-16,removed,SDN,entity,LA RIVIERA,Panama,SDNTK,Counter Narcotics,,
+24547,705,2026-12-16,removed,SDN,entity,WAREHOUSE OUTLETS,Panama,SDNTK,Counter Narcotics,,
+24548,705,2026-12-16,removed,SDN,entity,TROLL PROPERTIES,Panama,SDNTK,Counter Narcotics,,
+24549,705,2026-12-16,removed,SDN,entity,INMOBILIARIA MULTI-TIENDAS,Panama,SDNTK,Counter Narcotics,,
+24550,705,2026-12-16,removed,SDN,entity,DISTRIBUIDORA MARBELLA,Panama,SDNTK,Counter Narcotics,,
+24551,705,2026-12-16,removed,SDN,entity,LAGUNA MAR INTERNACIONAL,Panama,SDNTK,Counter Narcotics,,
+24552,705,2026-12-16,removed,SDN,entity,VISION 20-20,Panama,SDNTK,Counter Narcotics,,
+24553,705,2026-12-16,removed,SDN,entity,GRUPO CEDRO PANAMA S.A.,Unknown,SDNTK,Counter Narcotics,,
+24554,705,2026-12-16,removed,SDN,entity,ADJUSTMENT BUSINESS CORP.,Panama,SDNTK,Counter Narcotics,,
+24555,705,2026-12-16,removed,SDN,entity,MEDAL INVERSIONES,Panama,SDNTK,Counter Narcotics,,
+24556,705,2026-12-16,removed,SDN,entity,DESARROLLO URBANISTICO DEL ATLANTICO,Panama,SDNTK,Counter Narcotics,D.U.A.S.A.,
+24557,705,2026-12-16,removed,SDN,entity,"""D.U.A.S.A.""",Panama,SDNTK,Counter Narcotics,"DESARROLLO URBANISTICO DEL ATLANTICO, S.A.",
+24558,705,2026-12-16,removed,SDN,entity,WESTLINE ENTERPRISES,Panama,SDNTK,Counter Narcotics,,
