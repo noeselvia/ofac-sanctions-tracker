@@ -24464,3 +24464,11 @@ change_id,action_id,change_date,action,list_name,entity_type,name,country,progra
 24463,703,2026-12-10,added,SDN,individual,"AL-AWLAKI, Sa'ad bin Atef",Yemen,SDGT,Counter Terrorism,"AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif",AL-QA'IDA IN THE ARABIAN PENINSULA
 24464,703,2026-12-10,added,SDN,individual,"AL-QOSI, Ibrahim Ahmed Mahmoud",Sudan,SDGT,Counter Terrorism,"AL-SUDANI, Abu Khubaib|AL-SUDANI, Khubayb",AL-QA'IDA IN THE ARABIAN PENINSULA
 24465,703,2026-12-10,updated,SDN,individual,"NABAGALA, Hamidah",Uganda,SDGT,Counter Terrorism,"NABAGGALA, Hamida|NABAGGALA, Hamidah",ISLAMIC STATE OF IRAQ AND THE LEVANT
+24466,704,2026-12-15,added,SDN,individual,"KIMLEAP, Phat",Cambodia,CYBER4,Cyber,,"LEAP SOMNANG SECURITY CO., LTD."
+24467,704,2026-12-15,added,SDN,individual,"SOPHAT, Ban",Cambodia,CYBER4,Cyber,,"LEAP SOMNANG SECURITY CO., LTD."
+24468,704,2026-12-15,added,SDN,entity,BEST CAMBODIA SECURITY SERVICE CO.,Cambodia,CYBER4,Cyber,BCS,
+24469,704,2026-12-15,added,SDN,entity,DARA SECURITY SERVICE CO.,Cambodia,CYBER4,Cyber,,
+24470,704,2026-12-15,added,SDN,entity,LAOS MOBILE COMMUNICATIONS SOLE CO LTD,Laos,CYBER4,Cyber,,
+24471,704,2026-12-15,added,SDN,entity,LEAP SOMNANG SECURITY CO.,Cambodia,CYBER4,Cyber,,
+24472,704,2026-12-15,added,SDN,entity,SECURITY RESPONSE CAMBODIA CO.,Cambodia,CYBER4,Cyber,,
+24473,704,2026-12-15,added,SDN,entity,ZD SECURITY CO.,Cambodia,CYBER4,Cyber,BIC SECURITY,
