@@ -56,7 +56,7 @@
 767,465,"Devonshire House, 1 Devonshire Street","London","United Kingdom",-0- 
 768,466,"Kawabe Building, 1-5 Kanda Nishiki-Cho, Chiyoda-Ku","Tokyo","Japan",-0- 
 815,500,"5250 Ferrier Street","Montreal, Quebec","Canada",-0- 
-906,44386,"4th Floor, 189 Marsh Wall","London E14 9SH","United Kingdom",-0- 
+906,44386,"SQB Building, 4th Floor, 77 Marsh Wall","London E14 9SH","United Kingdom",-0- 
 906,44387,"Edificio Atlantic, Oficina 4 H, Calle D No. 8 entre 1ra. y 3ra., Vedado, Plaza de la Revolucion","Havana 10400","Cuba",-0- 
 907,572,"54 Rue Richelieu","Paris","France",-0- 
 1042,660,-0- ,-0- ,"Spain",-0- 
@@ -20541,7 +20541,6 @@
 51266,78315,-0- ,-0- ,"Venezuela",-0- 
 51267,78014,"Room 1, Building 4, Lane 3-y Mitinskiy","Moscow 125368","Russia",-0- 
 51268,78130,-0- ,"Caracas","Venezuela",-0- 
-51269,78131,-0- ,-0- ,"Venezuela",-0- 
 51270,78109,-0- ,"Caracas","Venezuela",-0- 
 51271,78112,-0- ,-0- ,"Venezuela",-0- 
 51272,78132,-0- ,-0- ,"Venezuela",-0- 
@@ -22681,24 +22680,9 @@
 55064,84197,-0- ,"Khabarovsk","Russia",-0- 
 55065,84199,-0- ,-0- ,"Russia",-0- 
 55082,84212,-0- ,"Dubai","United Arab Emirates",-0- 
-55083,84214,"Unit 2502, Preatoni Tower, Cluster L2, Jumeirah Lakes Towers","Dubai","United Arab Emirates",-0- 
-55084,84215,-0- ,-0- ,-0- ,-0- 
-55085,84217,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55086,84218,-0- ,-0- ,-0- ,-0- 
-55089,84223,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55090,84224,-0- ,-0- ,-0- ,-0- 
-55091,84226,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55092,84227,-0- ,-0- ,-0- ,-0- 
-55093,84229,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55094,84230,-0- ,-0- ,-0- ,-0- 
-55095,84232,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55096,84233,-0- ,-0- ,-0- ,-0- 
-55097,84234,-0- ,-0- ,-0- ,-0- 
-55098,84235,-0- ,-0- ,-0- ,-0- 
 55099,84237,"S18W1119, Shed No. 18, Al Hulaila Industrial Zone-FZ","Ras al Khaimah","United Arab Emirates",-0- 
 55099,84611,"Office 911, Cluster C, Jumeira Lake Towers, Gold Crest Executive Towers","Dubai","United Arab Emirates",-0- 
 55099,84636,"P.O. Box 643735","Dubai","United Arab Emirates",-0- 
-55100,84238,-0- ,-0- ,-0- ,-0- 
 55183,84422,-0- ,"Vladivostok","Russia",-0- 
 55189,84405,"Airport St","Sana'a","Yemen",-0- 
 55190,84408,-0- ,"Al Hudaydah","Yemen",-0- 
@@ -25256,5 +25240,46 @@
 59361,91482,-0- ,"Ma'rib, Ma'rib Governorate","Yemen",-0- 
 59362,91484,"Tuol Sangkae","Ruessei Kaev, Phnom Penh","Cambodia",-0- 
 59363,91486,"Khnar, Chreav","Siem Reap, Siem Reap 17256","Cambodia",-0- 
+59364,91488,-0- ,-0- ,"Cuba",-0- 
+59364,91489,-0- ,-0- ,"United Kingdom",-0- 
+59365,91491,-0- ,"London","United Kingdom",-0- 
+59366,91493,-0- ,-0- ,"United Kingdom",-0- 
+59366,91494,"Dragones","Havana","Cuba",-0- 
+59367,91496,-0- ,"London","United Kingdom",-0- 
+59368,91498,-0- ,"Granma","Cuba",-0- 
+59369,91500,-0- ,"Panama City","Panama",-0- 
+59370,91502,-0- ,"Bayamo, Granma","Cuba",-0- 
+59371,91504,-0- ,"Havana","Cuba",-0- 
+59372,91506,-0- ,"Havana","Cuba",-0- 
+59373,91508,-0- ,"Havana","Cuba",-0- 
+59374,91510,-0- ,"Havana","Cuba",-0- 
+59375,91512,-0- ,"Santa Clara","Cuba",-0- 
+59376,91514,-0- ,"Havana","Cuba",-0- 
+59377,91516,-0- ,"Havana","Cuba",-0- 
+59377,91517,-0- ,"Holguin","Cuba",-0- 
+59377,91518,-0- ,"Camaguey","Cuba",-0- 
+59390,91540,"Room A-522, 188, Yesheng Lu, Pilot Free Trade Zone, Pudong Xinqu","Shanghai 201306","China",-0- 
+59391,91542,"18/B, Victoria Street, Victoria Extension Road","Thoothukudi, Tamil Nadu 628002","India",-0- 
+59392,91544,-0- ,-0- ,"India",-0- 
 59396,91551,"Dongnaxok-Nua Village, Sikohottabong","Vientiane","Laos",-0- 
+59397,91553,-0- ,-0- ,"Russia",-0- 
+59397,91554,-0- ,-0- ,"Ukraine",-0- 
+59403,91565,"1011, Universal Majestic, Ghatkopar Mankhurd Link Road, Chembur West","Mumbai, Maharashtra 400088","India",-0- 
+59404,91568,-0- ,"Mumbai","India",-0- 
+59405,91570,-0- ,"Mumbai","India",-0- 
+59407,91574,"No. 19, Ground Floor, Shahriyar Street, Mahmoudieh, Tajrish City, Central District","Tehran, Tehran 1986656654","Iran",-0- 
+59408,91576,"Yesilkoy Mah. Ataturk Cad. No: 10 A2, Blok D:182 - Istanbul Dunya Ticaret Merkezi","Istanbul 34149","Turkey",-0- 
+59408,91577,"Ataturk, 1. Ikitelli Cad. 1/A D:20","Basaksehir, Istanbul 34490","Turkey",-0- 
+59409,91579,"Floor 2, No. 54, Falamak crossroad, Dademan Blvd, Shahrak-e-Gharb","Tehran","Iran",-0- 
+59409,91580,"No. 1, Emam Ali, Blvd., Mohammad Shahr","Karaj","Iran",-0- 
+59410,91583,"D:0, No:17 Baspinar (Organize) Osb Mahallesi O.S.B. 5., Bolge 83541 Nolu Caddesi","Sehitkamil, Gaziantep 27500","Turkey",-0- 
+59411,91585,-0- ,"Sehitkamil, Gaziantep","Turkey",-0- 
+59422,91607,"Office 960, Tamani Arts Office, Business Bay","Dubai","United Arab Emirates",-0- 
+59423,91608,-0- ,-0- ,-0- ,-0- 
+59424,91610,"Ziya Gokalp Mah. Suleyman Demirel Bulv. Mall of Istanbul Ofis, Blok No: 7F/129","Basaksehir, Istanbul","Turkey",-0- 
+59425,91612,"No: 28 Doganlar 1419 Sokak","Bornova, Izmir 35050","Turkey",-0- 
+59426,91615,-0- ,"Bousher","Oman",-0- 
+59427,91617,"Plot No. 548-549, Gate 3, Street 4, Quaid-e-Azam Truck Stand, Hawksbay Road, Kemari Town, Karachi West","Karachi, Sindh","Pakistan",-0- 
+59427,91618,"Office No. 305, Plot No. 500/A, Gate No. 3, New Truck Stand, Hawksbay Road","Karachi, Sindh","Pakistan",-0- 
+59430,91639,-0- ,"Santa Cruz del Norte","Cuba",-0- 
 
