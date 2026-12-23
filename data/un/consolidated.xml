@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-12-22T00:00:06.078Z">
+<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-12-23T00:00:03.403Z">
   <INDIVIDUALS>
     <INDIVIDUAL>
       <DATAID>6907993</DATAID>
@@ -45663,12 +45663,15 @@ humura2020@gmail.com. INTERPOL-UN Security Council Special Notice:https://www.in
       <UN_LIST_TYPE>DRC</UN_LIST_TYPE>
       <REFERENCE_NUMBER>CDe.006</REFERENCE_NUMBER>
       <LISTED_ON>2012-12-31</LISTED_ON>
-      <COMMENTS1>e-mail: mouvementdu23mars1@gmail.com INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Entities</COMMENTS1>
+      <COMMENTS1>Reportedly rebranded in October 2026; former members/structures reportedly integrated into the Front pour la Refondation de la Nation (FRN), listed under (CDe.010). e-mail: mouvementdu23mars1@gmail.com INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Entities</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Entities#2013-16541</INTERPOL_LINK>
       <LIST_TYPE>
         <VALUE>UN List</VALUE>
       </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE>2026-12-22</VALUE>
+      </LAST_DAY_UPDATED>
       <ENTITY_ALIAS>
         <QUALITY>a.k.a.</QUALITY>
         <ALIAS_NAME>Mouvement du 23 mars</ALIAS_NAME>
