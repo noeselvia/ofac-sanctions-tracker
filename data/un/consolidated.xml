@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-12-29T00:00:05.147Z">
+<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-12-30T00:00:00.870Z">
   <INDIVIDUALS>
     <INDIVIDUAL>
       <DATAID>6907993</DATAID>
@@ -32446,7 +32446,7 @@ Feb. 2020</NOTE>
       <LISTED_ON>2020-10-08</LISTED_ON>
       <GENDER>Male</GENDER>
       <NAME_ORIGINAL_SCRIPT>جمال حسين حسن زينيه </NAME_ORIGINAL_SCRIPT>
-      <COMMENTS1>Leader of Al-Nusrah Front for the People of the Levant (formerly listed) in West Kalamoun, Syrian Arab Republic. Mother’s name is Amina Tohmeh INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <COMMENTS1>Leader of Al-Nusrah Front for the People of the Levant (formerly listed) in West Kalamoun, Syrian Arab Republic. Mother’s name is Amina Tohmeh (أمينة طعمه)  INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
       <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
       <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2020-64485</INTERPOL_LINK>
       <NATIONALITY>
@@ -32456,7 +32456,7 @@ Feb. 2020</NOTE>
         <VALUE>UN List</VALUE>
       </LIST_TYPE>
       <LAST_DAY_UPDATED>
-        <VALUE/>
+        <VALUE>2026-12-29</VALUE>
       </LAST_DAY_UPDATED>
       <LAST_REVIEWED_ON>
         <VALUE>2025-12-31</VALUE>
@@ -32468,6 +32468,7 @@ Feb. 2020</NOTE>
       <INDIVIDUAL_ALIAS>
         <QUALITY>Low</QUALITY>
         <ALIAS_NAME>Abu Malek El Talleh</ALIAS_NAME>
+        <NOTE>أبو مالك التلي</NOTE>
       </INDIVIDUAL_ALIAS>
       <INDIVIDUAL_ALIAS>
         <QUALITY>Low</QUALITY>
@@ -32492,6 +32493,7 @@ Feb. 2020</NOTE>
         <CITY>Arsal</CITY>
         <STATE_PROVINCE>Bekaa</STATE_PROVINCE>
         <COUNTRY>Lebanon</COUNTRY>
+        <NOTE>former address</NOTE>
       </INDIVIDUAL_ADDRESS>
       <INDIVIDUAL_DATE_OF_BIRTH>
         <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
